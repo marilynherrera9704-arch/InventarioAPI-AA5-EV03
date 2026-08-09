@@ -5,5 +5,4 @@ Pendiente de crear el repositorio en GitHub.
 Nombre sugerido:
 InventarioAPI-AA5-EV03
 
-Después de crear y subir el proyecto, reemplazar este texto por:
-https://github.com/TU-USUARIO/InventarioAPI-AA5-EV03
+https://github.com/marilynherrera9704-arch/InventarioAPI-AA5-EV03.git
